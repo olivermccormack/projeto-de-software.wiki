@@ -19,6 +19,7 @@ Produto deve funcionar no momento correto, não sendo ativado quando o usuário 
 Possíveis riscos caso o projeto não seja entregue, ocorra uma falha no produto ou no desenvolvimento do mesmo incluem a ausência desta camada extra de proteção contra acidentes automobilísticos ou um erro no reconhecimento do estado de lucidez do motorista e uma falha na prevenção de um possível acidente.
 
 Contexto:
+
 Muitos acidentes de trânsito ocorrem por causa do motorista estar sonolento ou dormindo. Assim, uma montadora de carros deseja desenvolver um software embarcado para detectar os motoristas sonolentos e avisá-los sobre tal estado.
 
 O sistema deve contar com uma câmera embutida no volante, ter acesso ao sistema de som e visual do veículo. Caso o veículo não esteja em movimento após um período de tempo, o sistema emitirá uma notificação sonora e visual, pelo tablet embutido, questionando se o condutor desejaria desativar o software temporariamente.
