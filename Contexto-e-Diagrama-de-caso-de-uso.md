@@ -8,8 +8,7 @@ Mas conforme o veículo se movimenta, o software obrigatoriamente ativa e analis
 
 ***
 
-Diagrama de Caso de Uso:
+Diagrama de Caso de Uso: https://i.imgur.com/sXM8WIA.png
 
 ![image](https://user-images.githubusercontent.com/94193630/224511066-947efb37-2179-4eea-b003-5269e79911b5.png)
 
-https://i.imgur.com/sXM8WIA.png
