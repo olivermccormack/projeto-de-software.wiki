@@ -6,5 +6,9 @@ O sistema deve contar com uma câmera embutida no volante, ter acesso ao sistema
 
 Mas conforme o veículo se movimenta, o software obrigatoriamente ativa e analisa a expressão facial do condutor em tempo real. A partir desta análise, uma alarme será emitido pelos alto-falantes do veículo caso detecte comportamento sonolento. Por fim, o condutor deverá interagir com o sistema para interromper o alarme. 
 
+***
+
+Diagrama de Caso de Uso:
+
 ![image](https://user-images.githubusercontent.com/94193630/224511066-947efb37-2179-4eea-b003-5269e79911b5.png)
 
