@@ -12,3 +12,4 @@ Diagrama de Caso de Uso:
 
 ![image](https://user-images.githubusercontent.com/94193630/224511066-947efb37-2179-4eea-b003-5269e79911b5.png)
 
+https://i.imgur.com/sXM8WIA.png
