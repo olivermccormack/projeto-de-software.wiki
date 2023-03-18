@@ -1,0 +1,1 @@
+[Planilha no excel](https://docs.google.com/spreadsheets/d/1PNsbWDno-tt1uI4mhM3pjeC6cUr4rJE_eyh0C-NAhGc/edit#gid=0)
