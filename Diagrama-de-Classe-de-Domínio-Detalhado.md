@@ -1,3 +1,2 @@
-https://i.imgur.com/8t7pXM9.png
-
-![image](https://github.com/olivermccormack/projeto-de-software/assets/94193630/c13da043-ee44-47db-8b86-ed5166cfe076)
+https://i.imgur.com/aXT9nni.png
+![image](https://github.com/olivermccormack/projeto-de-software/assets/94193630/7377f40a-6f03-4c59-94bf-a56de9a44847)
